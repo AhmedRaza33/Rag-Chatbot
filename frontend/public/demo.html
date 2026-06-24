@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velaro — Demo Website with Chat Widget</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: Georgia, serif; background: #f7f4f0; color: #2c2420; }
+      nav {
+        display: flex; justify-content: space-between; align-items: center;
+        padding: 1.25rem 3rem; background: #4a3c31; color: #b8a68a;
+      }
+      nav img { height: 36px; border-radius: 50%; }
+      .hero {
+        text-align: center; padding: 6rem 2rem;
+        background: linear-gradient(180deg, #f7f4f0 0%, #ece8e3 100%);
+      }
+      .hero h1 { font-size: 2.5rem; letter-spacing: 0.15em; margin-bottom: 1rem; }
+      .hero p { color: #7a6f66; max-width: 480px; margin: 0 auto; line-height: 1.7; }
+      .note {
+        max-width: 600px; margin: 3rem auto; padding: 1.5rem;
+        background: #fff; border-radius: 12px; border: 1px solid #e8e0d8;
+        font-family: monospace; font-size: 0.8rem; line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <img src="/logo.png" alt="Velaro" />
+      <span>VÉLARO</span>
+    </nav>
+    <section class="hero">
+      <h1>VÉLARO</h1>
+      <p>Premium knitwear crafted in Islamabad. Click the chat icon in the bottom-right corner to talk to our support team.</p>
+    </section>
+    <div class="note">
+      <strong>Embed code for your real website:</strong><br /><br />
+      &lt;script<br />
+      &nbsp;&nbsp;src="http://localhost:5173/embed.js"<br />
+      &nbsp;&nbsp;data-widget-url="http://localhost:5173"<br />
+      &nbsp;&nbsp;data-api-url="http://localhost:8000"<br />
+      &gt;&lt;/script&gt;
+    </div>
+
+    <!-- Velaro Chat Widget -->
+    <script
+      src="/embed.js"
+      data-widget-url="http://localhost:5173"
+      data-api-url="http://localhost:8000"
+    ></script>
+  </body>
+</html>
